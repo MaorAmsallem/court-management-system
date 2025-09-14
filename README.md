@@ -25,7 +25,6 @@ src/
 ├── enums/          # Domain enumerations
 ├── exceptions/     # Custom exception classes
 ├── autopilot/      # Automation and export utilities
-└── test/           # Test files
 ```
 
 ## 🛠️ Technology Stack
