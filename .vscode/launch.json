@@ -1,0 +1,41 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Summer_HW_sol/view.Main",
+            "projectName": "Summer_HW"
+        },
+        {
+            "type": "java",
+            "name": "LoginFrame",
+            "request": "launch",
+            "mainClass": "Summer_HW_sol/view.LoginFrame",
+            "projectName": "Summer_HW"
+        },
+        {
+            "type": "java",
+            "name": "Launch LoginFrame",
+            "request": "launch",
+            "mainClass": "view.LoginFrame",
+            "projectName": "HW2_maor",
+            "classpath": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/lib/*"
+            ]
+        },
+        {
+            "type": "java",
+            "name": "Launch Main",
+            "request": "launch",
+            "mainClass": "view.Main",
+            "projectName": "HW2_maor",
+            "classpath": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/lib/*"
+            ]
+        }
+    ]
+}
